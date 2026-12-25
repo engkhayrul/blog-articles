@@ -1,1 +1,9 @@
 # blog-articles
+
+## Articles
+
+<!-- ARTICLES:START -->
+| Date | Article | Original |
+| :--- | :--- | :--- |
+| 2026-12-25 | [Laravel Security Hardening: Mass-Assignment, Guards & JSON DoS](./articles/laravel-security-hardening-mass-assignment-guards-json-dos.md) | [Read on Blog](https://coderkhayrul.com/blog/laravel-security-hardening-mass-assignment-guards-json-dos) |
+<!-- ARTICLES:END -->
