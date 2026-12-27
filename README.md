@@ -5,6 +5,7 @@
 <!-- ARTICLES:START -->
 | Date | Article | Original |
 | :--- | :--- | :--- |
+| 2026-12-27 | [Full-Stack Web Engineering 2027: Why Architecture Beats UI Alone](./articles/full-stack-web-engineering-2027-architecture-vs-ui.md) | [Read on Blog](https://coderkhayrul.com/blog/full-stack-web-engineering-2027-architecture-vs-ui) |
 | 2026-12-26 | [Mastering the Laravel AI SDK: Structured JSON and Cost Optimization](./articles/laravel-ai-sdk-structured-json-cost-control.md) | [Read on Blog](https://coderkhayrul.com/blog/laravel-ai-sdk-structured-json-cost-control) |
 | 2026-12-26 | [Preventing Stock Overselling in Laravel: A Senior Engineering Guide](./articles/prevent-stock-overselling-laravel-flash-sales.md) | [Read on Blog](https://coderkhayrul.com/blog/prevent-stock-overselling-laravel-flash-sales) |
 | 2026-12-26 | [Scaling Laravel Reverb Without Redis: Using the Database Driver](./articles/scaling-laravel-reverb-without-redis-database-driver.md) | [Read on Blog](https://coderkhayrul.com/blog/scaling-laravel-reverb-without-redis-database-driver) |
