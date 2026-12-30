@@ -5,6 +5,7 @@
 <!-- ARTICLES:START -->
 | Date | Article | Original |
 | :--- | :--- | :--- |
+| 2026-12-30 | [Practical AWS Cost Optimization for Lean Engineering Teams](./articles/practical-aws-cost-optimization-lean-teams.md) | [Read on Blog](https://coderkhayrul.com/blog/practical-aws-cost-optimization-lean-teams) |
 | 2026-12-29 | [Custom E-Commerce vs. Off-the-Shelf: Scaling SMEs with Laravel](./articles/custom-ecommerce-vs-off-the-shelf-sme-growth.md) | [Read on Blog](https://coderkhayrul.com/blog/custom-ecommerce-vs-off-the-shelf-sme-growth) |
 | 2026-12-28 | [Laravel + Vue.js Production Checklist: API Security & Performance](./articles/laravel-vue-production-checklist-security-performance.md) | [Read on Blog](https://coderkhayrul.com/blog/laravel-vue-production-checklist-security-performance) |
 | 2026-12-27 | [Full-Stack Web Engineering 2027: Why Architecture Beats UI Alone](./articles/full-stack-web-engineering-2027-architecture-vs-ui.md) | [Read on Blog](https://coderkhayrul.com/blog/full-stack-web-engineering-2027-architecture-vs-ui) |
