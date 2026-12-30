@@ -5,6 +5,7 @@
 <!-- ARTICLES:START -->
 | Date | Article | Original |
 | :--- | :--- | :--- |
+| 2026-12-30 | [AI Shopping in 2027: Optimizing Ecommerce for ChatGPT & Google AI](./articles/ai-shopping-2027-ecommerce-optimization.md) | [Read on Blog](https://coderkhayrul.com/blog/ai-shopping-2027-ecommerce-optimization) |
 | 2026-12-30 | [Custom Software Cost in Bangladesh: ERP, CRM and POS Budget Guide](./articles/custom-software-cost-in-bangladesh-erp-crm-pos.md) | [Read on Blog](https://coderkhayrul.com/blog/custom-software-cost-in-bangladesh-erp-crm-pos) |
 | 2026-12-30 | [Ecommerce Website Cost in Bangladesh 2026: Template vs WooCommerce vs Custom Laravel](./articles/ecommerce-website-cost-in-bangladesh-2026.md) | [Read on Blog](https://coderkhayrul.com/blog/ecommerce-website-cost-in-bangladesh-2026) |
 | 2026-12-30 | [Practical AWS Cost Optimization for Lean Engineering Teams](./articles/practical-aws-cost-optimization-lean-teams.md) | [Read on Blog](https://coderkhayrul.com/blog/practical-aws-cost-optimization-lean-teams) |
