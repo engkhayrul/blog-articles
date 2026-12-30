@@ -5,6 +5,7 @@
 <!-- ARTICLES:START -->
 | Date | Article | Original |
 | :--- | :--- | :--- |
+| 2026-12-30 | [Ecommerce Website Cost in Bangladesh 2026: Template vs WooCommerce vs Custom Laravel](./articles/ecommerce-website-cost-in-bangladesh-2026.md) | [Read on Blog](https://coderkhayrul.com/blog/ecommerce-website-cost-in-bangladesh-2026) |
 | 2026-12-30 | [Practical AWS Cost Optimization for Lean Engineering Teams](./articles/practical-aws-cost-optimization-lean-teams.md) | [Read on Blog](https://coderkhayrul.com/blog/practical-aws-cost-optimization-lean-teams) |
 | 2026-12-29 | [Custom E-Commerce vs. Off-the-Shelf: Scaling SMEs with Laravel](./articles/custom-ecommerce-vs-off-the-shelf-sme-growth.md) | [Read on Blog](https://coderkhayrul.com/blog/custom-ecommerce-vs-off-the-shelf-sme-growth) |
 | 2026-12-28 | [Laravel + Vue.js Production Checklist: API Security & Performance](./articles/laravel-vue-production-checklist-security-performance.md) | [Read on Blog](https://coderkhayrul.com/blog/laravel-vue-production-checklist-security-performance) |
