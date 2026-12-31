@@ -6,6 +6,7 @@
 | Date | Article | Original |
 | :--- | :--- | :--- |
 | 2026-12-31 | [How Much Does It Cost to Hire a Laravel Developer in 2027?](./articles/hire-laravel-developer-cost-2027.md) | [Read on Blog](https://coderkhayrul.com/blog/hire-laravel-developer-cost-2027) |
+| 2026-12-31 | [Laravel Maintenance Services: What Is Included and What It Costs in 2027](./articles/laravel-maintenance-services-what-is-included-and-what-it-costs-in-2027.md) | [Read on Blog](https://coderkhayrul.com/blog/laravel-maintenance-services-what-is-included-and-what-it-costs-in-2027) |
 | 2026-12-31 | [Why White-Label Engineering Partnerships Win for Digital Agencies](./articles/why-white-label-engineering-partnerships-win-for-digital-agencies.md) | [Read on Blog](https://coderkhayrul.com/blog/why-white-label-engineering-partnerships-win-for-digital-agencies) |
 | 2026-12-30 | [AI Shopping in 2027: Optimizing Ecommerce for ChatGPT & Google AI](./articles/ai-shopping-2027-ecommerce-optimization.md) | [Read on Blog](https://coderkhayrul.com/blog/ai-shopping-2027-ecommerce-optimization) |
 | 2026-12-30 | [Custom Software Cost in Bangladesh: ERP, CRM and POS Budget Guide](./articles/custom-software-cost-in-bangladesh-erp-crm-pos.md) | [Read on Blog](https://coderkhayrul.com/blog/custom-software-cost-in-bangladesh-erp-crm-pos) |
