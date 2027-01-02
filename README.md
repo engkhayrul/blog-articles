@@ -5,6 +5,7 @@
 <!-- ARTICLES:START -->
 | Date | Article | Original |
 | :--- | :--- | :--- |
+| 2027-01-02 | [Hire a Laravel Team Lead in 2027: Cost vs. Value for Scaling Startups](./articles/hire-a-laravel-team-lead.md) | [Read on Blog](https://coderkhayrul.com/blog/hire-a-laravel-team-lead) |
 | 2027-01-01 | [Top 5 Qualities to Look for When Hiring Remote Laravel Engineers](./articles/top-5-qualities-hiring-remote-laravel-engineers.md) | [Read on Blog](https://coderkhayrul.com/blog/top-5-qualities-hiring-remote-laravel-engineers) |
 | 2026-12-31 | [How Much Does It Cost to Hire a Laravel Developer in 2027?](./articles/hire-laravel-developer-cost-2027.md) | [Read on Blog](https://coderkhayrul.com/blog/hire-laravel-developer-cost-2027) |
 | 2026-12-31 | [Laravel Maintenance Services: What Is Included and What It Costs in 2027](./articles/laravel-maintenance-services-what-is-included-and-what-it-costs-in-2027.md) | [Read on Blog](https://coderkhayrul.com/blog/laravel-maintenance-services-what-is-included-and-what-it-costs-in-2027) |
